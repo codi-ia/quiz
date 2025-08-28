@@ -1,0 +1,11 @@
+
+export interface QuizQuestion {
+  id: number;
+  question: string;
+  options: string[];
+  correctAnswer: number;
+}
+
+export interface Votes {
+  [optionIndex: number]: string[];
+}
